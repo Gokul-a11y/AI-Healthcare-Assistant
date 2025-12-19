@@ -1,0 +1,44 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "vanakkam", "வணக்கம்"],
+      "responses": [
+        "Hello! How can I help you?",
+        "வணக்கம்! நான் உங்களுக்கு எப்படி உதவலாம்?"
+      ]
+    },
+    {
+      "tag": "fever",
+      "patterns": ["I have fever", "fever", "எனக்கு காய்ச்சல்"],
+      "responses": [
+        "Please take rest and drink plenty of fluids.",
+        "தயவு செய்து ஓய்வு எடுத்து அதிகமான தண்ணீர் குடிக்கவும்."
+      ]
+    },
+    {
+      "tag": "headache",
+      "patterns": ["headache", "head pain", "எனக்கு தலைவலி"],
+      "responses": [
+        "Try to rest in a quiet place.",
+        "அமைதியான இடத்தில் ஓய்வு எடுக்கவும்."
+      ]
+    },
+    {
+      "tag": "emergency",
+      "patterns": ["emergency", "help me", "உதவி வேண்டும்", "அவசரம்"],
+      "responses": [
+        "This looks like an emergency. Please contact a doctor immediately.",
+        "இது அவசர நிலை. தயவு செய்து உடனடியாக மருத்துவரை அணுகவும்."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "thank you", "நன்றி"],
+      "responses": [
+        "Take care! Stay healthy.",
+        "நலமாக இருங்கள்!"
+      ]
+    }
+  ]
+}
